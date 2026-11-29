@@ -9,3 +9,9 @@
 skills-lock.json
 DESIGN.md
 PRODUCT.md
+
+# LaTeX sources for the CV/resumes (PDFs in etc/ are published)
+etc/*.tex
+*.aux
+*.log
+*.out
