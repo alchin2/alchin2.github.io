@@ -119,87 +119,79 @@
 
         <!-- Experience -->
         <section class="panel" id="experience" aria-labelledby="experience-title">
-            <div class="wrap industry">
-                <aside class="industry-side">
-                    <div class="glyph rise"><span class="glyph-zh" lang="zh-Hant" aria-hidden="true">工</span><span class="glyph-gloss">“gōng” - work</span></div>
-                    <h1 id="experience-title" tabindex="-1" class="rise" style="--i:1">Experience</h1>
-                    <figure class="side-quote rise" style="--i:2">
-                        <blockquote>
-                            <img src="etc/figures/mom-quote.webp" width="503" height="1007" loading="lazy" lang="zh-Hans"
-                                alt="要做全力做，另外别做">
-                        </blockquote>
-                        <figcaption>- Ann Hsu</figcaption>
-                    </figure>
-                </aside>
-
-                <div>
-                    <article class="entry rise" style="--i:1">
-                        <p class="entry-date">Spring 2027</p>
-                        <div>
-                            <h2>Software Developer Co-op (incoming)</h2>
-                            <p class="entry-org">IBM QRadar SOAR, Lowell, MA</p>
-                        </div>
-                    </article>
-
-                    <article class="entry rise" style="--i:2">
-                        <p class="entry-date">Jun 2026 - Sep 2026</p>
-                        <div>
-                            <h2>Software Engineer, Contract</h2>
-                            <p class="entry-org">Essenergy Inc., Milpitas, CA</p>
-                            <ul>
-                                <li>Proposed and shipped end-to-end order-processing automation in Python/Playwright covering authentication, labels, tracking, invoicing, and inventory for 30+ weekly orders across 3 vendor portals.</li>
-                                <li>Made daily runs fully unattended by deploying the Dockerized workflow on AWS Lightsail with cron, screenshot-and-log email alerts on failure, and a CLI resume flag to recover interrupted runs.</li>
-                                <li>Cut daily remittance reconciliation from about 30 minutes to under 1 minute with a pipeline that auto-matches invoice numbers across 1,800+ rows from 2 vendors and flags invalid or suspicious entries.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="entry rise" style="--i:3">
-                        <p class="entry-date">Jun 2026 - Sep 2026</p>
-                        <div>
-                            <h2>Data Analyst Intern</h2>
-                            <p class="entry-org">IDX Exchange, Remote</p>
-                            <ul>
-                                <li>Built a reproducible Python pipeline that cleaned 600,000+ raw CRMLS real-estate records into 400,000+ analysis-ready rows, automating ingestion, monthly consolidation, validation, feature engineering, and IQR outlier removal.</li>
-                                <li>Identified Sacramento as a high-growth market via analysis-ready feature tables and 2 Tableau dashboards covering closing activity, geographic trends, and agent and office performance.</li>
-                            </ul>
-                            <p class="links"><a href="https://github.com/alchin2/idx-data-analysis" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
-                        </div>
-                    </article>
-
+            <div class="wrap page-head">
+                <div class="glyph rise"><span class="glyph-zh" lang="zh-Hant" aria-hidden="true">工</span><span class="glyph-gloss">“gōng” - work</span></div>
+                <div class="rise" style="--i:1">
+                    <h1 id="experience-title" tabindex="-1">Experience</h1>
                 </div>
             </div>
 
-            <div class="band">
-                <div class="wrap">
-                    <h2>Leadership and volunteering</h2>
-                    <div class="roles">
-                        <article>
-                            <h3>Projects Director; previously AI Projects Mentor</h3>
-                            <p class="meta">ACM at UC San Diego, Mar 2026 - Present</p>
-                            <ul>
-                                <li>Run the project cycle for 8 SWE, AI, and Design teams via standups; organized workshops and showcases drawing 250+ students.</li>
-                                <li>Mentored AI teams from model training to deployment, writing starter code and reviewing pull requests.</li>
-                            </ul>
-                        </article>
-                        <article>
-                            <h3>Software Team</h3>
-                            <p class="meta">Triton Engineering Student Council, May 2026 - Present</p>
-                            <ul>
-                                <li>Built and deployed a Discord bot for internal council use on AWS Amplify.</li>
-                                <li>Contributing to the council website's redesign and TypeScript rewrite.</li>
-                            </ul>
-                        </article>
-                        <article>
-                            <h3>Performer; previously Operations Manager</h3>
-                            <p class="meta">LionDanceME, San Francisco, CA, Mar 2023 - Present (Operations Manager, Mar 2023 - Jun 2025)</p>
-                            <ul>
-                                <li>Performed at 300+ shows across the San Francisco Bay Area, entertaining audiences and spreading culture.</li>
-                                <li>Built a digital attendance tracking system that logged 750+ events, replacing manual record-keeping.</li>
-                                <li>Led teams on-site at performances as primary contact with event managers and clients.</li>
-                            </ul>
-                        </article>
-                    </div>
+            <div class="wrap industry-layout">
+                <figure class="side-quote rise" style="--i:2">
+                    <img src="etc/figures/qianli-zhixing.svg" width="1790" height="3310" lang="zh-Hant"
+                        alt="千里之行，始於足下 (A journey of a thousand miles begins beneath one's feet)">
+                </figure>
+
+                <div class="industry">
+                    <article class="entry rise" style="--i:1">
+                        <div class="entry-head">
+                            <h2>Software Developer Co-op, <span class="entry-at">IBM</span></h2>
+                            <p class="entry-date">Jan 2027 - May 2027</p>
+                        </div>
+                        <p class="blurb">Incoming co-op in Lowell, MA, joining the team behind QRadar SOAR, IBM's security orchestration and incident response platform.</p>
+                    </article>
+
+                    <article class="entry rise" style="--i:2">
+                        <div class="entry-head">
+                            <h2>Research Assistant, <span class="entry-at">Visual Learning Lab</span></h2>
+                            <p class="entry-date">Mar 2026 - Present</p>
+                        </div>
+                        <p class="blurb">Benchmark how CLIP and DINO models represent images, and build the lab's gaze-coding pipeline and open-source embedding package. <a href="#research">More in Research</a></p>
+                    </article>
+
+                    <article class="entry rise" style="--i:3">
+                        <div class="entry-head">
+                            <h2>Software Engineer, <span class="entry-at">Essenergy</span></h2>
+                            <p class="entry-date">Jun 2026 - Sep 2026</p>
+                        </div>
+                        <p class="blurb">Automated daily order processing across 3 vendor platforms with a Python/Playwright pipeline on AWS, replacing an hour of manual work a day.</p>
+                    </article>
+
+                    <article class="entry rise" style="--i:4">
+                        <div class="entry-head">
+                            <h2>Data Analyst Intern, <span class="entry-at">IDX Exchange</span></h2>
+                            <p class="entry-date">Jun 2026 - Sep 2026</p>
+                        </div>
+                        <p class="blurb">Built a Python pipeline that cleans 400,000+ CRMLS real-estate records for analysis, plus Tableau dashboards on market trends.</p>
+                        <p class="links"><a href="https://github.com/alchin2/idx-data-analysis" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+                    </article>
+
+                    <h2 class="entry-group rise" style="--i:5">Leadership and volunteering</h2>
+
+                    <article class="entry rise" style="--i:5">
+                        <div class="entry-head">
+                            <h3>Projects Director, <span class="entry-at">ACM at UC San Diego</span></h3>
+                            <p class="entry-date">Mar 2026 - Present</p>
+                        </div>
+                        <p class="blurb">Run project cycles for 10 SWE, AI, and Design teams per quarter, plus workshops and showcases drawing 250+ students. Started as an AI Projects Mentor.</p>
+                    </article>
+
+                    <article class="entry rise" style="--i:6">
+                        <div class="entry-head">
+                            <h3>Software Team, <span class="entry-at">Triton Engineering Student Council</span></h3>
+                            <p class="entry-date">May 2026 - Present</p>
+                        </div>
+                        <p class="blurb">Built the council's internal Discord bot and am helping rewrite its website in TypeScript.</p>
+                    </article>
+
+                    <article class="entry rise" style="--i:7">
+                        <div class="entry-head">
+                            <h3>Performer, <span class="entry-at">LionDanceME</span></h3>
+                            <p class="entry-date">Mar 2023 - Present</p>
+                        </div>
+                        <p class="blurb">Performed at 300+ Bay Area shows and built the team's digital attendance system, which has logged 750+ events. Operations Manager through Jun 2025.</p>
+                    </article>
+
                 </div>
             </div>
         </section>

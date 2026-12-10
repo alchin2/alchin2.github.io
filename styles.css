@@ -566,61 +566,55 @@ code {
 }
 
 /* Industry */
-.industry {
+.industry-layout {
     display: grid;
-    /* Just wide enough for the title, so the entries start close to it */
-    grid-template-columns: 15.5rem minmax(0, 1fr);
-    gap: clamp(32px, 4vw, 56px);
-    padding-block: clamp(40px, 6vw, 72px);
+    grid-template-columns: 12rem minmax(0, 52rem);
+    gap: clamp(40px, 6vw, 96px);
+    padding-bottom: clamp(48px, 7vw, 88px);
 }
 
-.industry-side {
+.side-quote {
     position: sticky;
     top: calc(var(--header) + 32px);
     align-self: start;
 }
 
-.industry-side h1 {
-    margin-top: 20px;
-}
-
-.side-quote {
-    margin-top: 32px;
-}
-
-.side-quote blockquote {
-    margin: 0;
-}
-
 .side-quote img {
-    width: auto;
-    height: 40dvh;
-}
-
-.side-quote figcaption {
-    margin-top: 14px;
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 14px;
-    line-height: 1.45;
-}
-
-.entry {
-    display: grid;
-    grid-template-columns: 9.5em minmax(0, 1fr);
-    gap: 24px;
+    width: 100%;
+    height: auto;
 }
 
 .entry + .entry {
-    margin-top: 44px;
+    margin-top: 28px;
+}
+
+/* Role on the left, date pushed right; wraps under the role when narrow */
+.entry-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2px 24px;
+}
+
+.entry-at {
+    color: var(--muted);
 }
 
 .entry-date {
-    padding-top: 7px;
     color: var(--muted);
     font-family: var(--sans);
     font-size: 14px;
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.entry .blurb {
+    margin-top: 6px;
+}
+
+.entry .links {
+    margin-top: 8px;
 }
 
 .entry-org {
@@ -632,9 +626,24 @@ code {
 
 .entry ul,
 .lab ul,
-.roles ul,
-.split-body ul {
+.split-body ul,
+.blurb {
     margin-top: 12px;
+}
+
+.entry-group {
+    margin-top: clamp(44px, 6vw, 64px);
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+}
+
+.entry-group + .entry {
+    margin-top: 20px;
+}
+
+.entry h3 {
+    font-size: 1.55rem;
 }
 
 .band {
@@ -642,14 +651,6 @@ code {
     padding-block: clamp(48px, 7vw, 80px);
 }
 
-.roles {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px clamp(32px, 6vw, 80px);
-    margin-top: 32px;
-}
-
-.roles li::marker,
 .lab li::marker {
     color: var(--blue);
 }
@@ -1015,33 +1016,6 @@ code {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .entry {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 2px;
-    }
-
-    .entry-date {
-        order: 1;
-        padding-top: 0;
-    }
-
-    .entry > div {
-        display: contents;
-    }
-
-    .entry h2 {
-        order: 0;
-    }
-
-    .entry-org {
-        order: 2;
-    }
-
-    .entry ul,
-    .entry .links {
-        order: 3;
-    }
-
     .split {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -1132,9 +1106,8 @@ code {
 
 
     .about,
-    .industry,
+    .industry-layout,
     .lab-grid,
-    .roles,
     .more,
     .courses {
         grid-template-columns: minmax(0, 1fr);
@@ -1144,16 +1117,14 @@ code {
         width: min(240px, 70%);
     }
 
-    .industry-side {
-        position: static;
-    }
-
+    /* The quote follows the roles on phones instead of pushing them down */
     .side-quote {
-        margin-top: 24px;
+        position: static;
+        order: 1;
     }
 
     .side-quote img {
-        height: 260px;
+        width: 8rem;
     }
 
     .page-head {
